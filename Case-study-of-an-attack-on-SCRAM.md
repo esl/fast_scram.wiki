@@ -10,6 +10,7 @@ count (first issue, server has revealed the salt).
 ```
 serverFirst() -> <<"r=fyko+d2lbbFgONRv9qkxdawL3rfcNHYJY1ZVvWVs7j,s=QSXCR+Q6sek8bf92,i=4096">>.
 ```
+Mallory is now able to prepare dictionaries for a Rainbow attack, knowing already the salt and iteration count.
 
 ## Case 1: MitM attack
 Was Mallory to be actually a MitM, and the previous two messages be legit messages exchanged between
@@ -68,4 +69,6 @@ given proof with the signature the server alone knows from the secret StoredKey 
 AuthMessage. So timing attacks on the StoredKeys comparisons wouldn't also work, as the StoredKey
 calculated from the given client's proof is also randomly variable.
 
+```
 serverFinal() -> <<"v=rmF9pqV8S7suAoZWja4dJRkFsKQ=">>.
+```
