@@ -1,5 +1,3 @@
-# Case study of an attack on SCRAM
-
 Suppose an attacker Mallory attempts to impersonate Alice. So upon establishing a connection with
 the server, Mallory sends:
 
